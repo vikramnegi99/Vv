@@ -1,6 +1,6 @@
 # Paper Trading Agent - Challenge Report
 
-- Generated: 2026-12-04T07:17:35+00:00
+- Generated: 2026-12-04T16:02:09+00:00
 - Software version: 2.0.0
 - Strategy version: baseline-meanrev-v2
 - Config version: cfg-2026.10b
@@ -14,7 +14,7 @@
 
 ## Challenge
 - Status: COMPLETE / lifecycle DEGRADED
-- Hours elapsed: 1166.47
+- Hours elapsed: 1175.21
 - First-trade requirement met: True
 - Canary completed: False
 - Deadline alert: False
@@ -35,9 +35,9 @@
 - executed: 0
 
 ## Rejection reasons
-- INSUFFICIENT_EDGE: 2727
-- MARKET_NEAR_RESOLVED: 2326
-- RISK_MAX_POSITIONS: 95
+- INSUFFICIENT_EDGE: 2736
+- MARKET_NEAR_RESOLVED: 2341
+- RISK_MAX_POSITIONS: 96
 - RISK_POSITION_SIZE: 9
 - SPREAD_TOO_WIDE: 1
 - RISK_DUPLICATE_POSITION: 1
